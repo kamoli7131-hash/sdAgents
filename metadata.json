@@ -1,0 +1,10 @@
+{
+  "name": "SalesDoc.io - SFA & Distribution Management",
+  "description": "Distributsiya va savdo agentlari (SFA) boshqaruv tizimi - Buyurtmalar, Omborxona, Marshrutlar, GPS monitoring, Mijozlar, Rejalar, Asl Belgisi va Kassa",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
